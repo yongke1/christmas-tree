@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+*.log
+
+# 单文件版会把照片内联进去，别提交
+圣诞树.html
+.tooling
